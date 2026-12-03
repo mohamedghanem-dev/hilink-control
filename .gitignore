@@ -10,3 +10,20 @@ android/.gradle/
 android/app/debug
 android/app/profile
 android/app/release
+
+# Secrets and signing keys
+android/key.properties
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example
+
+# Pub and test output
+.pub-cache/
+.pub/
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
